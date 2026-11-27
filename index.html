@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Справочник пользователей</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Справочник пользователей</h1>
+    <p class="subtitle">Данные загружаются с jsonplaceholder.typicode.com</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <button id="loadUsersBtn" class="btn btn-primary" type="button">
+        Загрузить пользователей
+      </button>
+
+      <label class="search-field" for="searchInput">
+        <span>Поиск по имени</span>
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Введите имя..."
+          autocomplete="off"
+          disabled
+        >
+      </label>
+    </section>
+
+    <div id="statusMessage" class="status" role="status" aria-live="polite"></div>
+
+    <div class="layout">
+      <section class="panel" aria-labelledby="usersHeading">
+        <h2 id="usersHeading">Пользователи</h2>
+        <div id="usersList" class="users-list"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="postsHeading">
+        <h2 id="postsHeading">Публикации</h2>
+        <div id="postsArea" class="posts-area">
+          <p class="placeholder">Выберите пользователя и нажмите «Показать публикации».</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
